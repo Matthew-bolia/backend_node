@@ -1,0 +1,25 @@
+{
+  "name": "cours",
+  "version": "1.0.0",
+  "description": "this is my node js course.",
+  "license": "ISC",
+  "author": "matthew",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": { 
+    "start": "NODE_ENV=production node app.js", 
+    "dev": "NODE_ENV=dveloppement Nodemon app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.4.0",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mariadb": "^3.5.5",
+    "sequelize": "^6.37.8",
+    "serve-favicon": "^2.5.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
