@@ -10,12 +10,16 @@ const sequelize = new Sequelize(
     process.env.DB_PASSWORD,
     {
     host: process.env.DB_HOST,
-    port: Number(process.env.DB_PORT || 3306),
-    dialect: 'mariadb',
+    port: Number(process.env.DB_PORT || 4000),
+    dialect: 'mysql',
     dialectOptions: {
-        timezone: 'Etc/GMT-2'
+        timezone: 'Etc/GMT-2',
+        ssl: {
+            require: true,
+            rejectUnauthorized: true
+        }
     },
-    logging: false
+    logging: true
     }
 )
 
