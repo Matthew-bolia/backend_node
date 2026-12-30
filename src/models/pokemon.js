@@ -74,10 +74,10 @@ module.exports = (sequelize, DataTypes) => {
             validate:{
                 isTypesValid(value) {
                     if(!value) {
-                        throw new error('Un pokemon doit avoir au moins un Type.')
+                        throw new Error('Un pokemon doit avoir au moins un Type.')
                     }
                     if(value.split(',').length > 3) {
-                        throw new error('Un pokemon ne peut pas avoir plus de trois(3) types.')
+                        throw new Error('Un pokemon ne peut pas avoir plus de trois(3) types.')
                     }
                     const types = value.split(',').map(type => type.trim()) 
                     for(const type of types) {

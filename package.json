@@ -6,9 +6,9 @@
   "author": "matthew",
   "type": "commonjs",
   "main": "app.js",
-  "scripts": { 
-    "start": "NODE_ENV=production node app.js", 
-    "dev": "NODE_ENV=dveloppement Nodemon app.js"
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
